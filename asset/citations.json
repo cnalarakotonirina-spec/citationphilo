@@ -1,0 +1,943 @@
+{
+  "documentInfo": {
+    "title": "Citations philosophiques",
+    "level": "Terminale A-C-D",
+    "sourceFile": "ilide.info-citation-philosophique-ta-tc-td-pr_98a9bfe19e1ece8463f7ace310706001.pdf"
+  },
+  "categories": [
+    {
+      "title": "NATURE DE L'HOMME / Ny maha izy ny olona",
+      "subCategories": [
+        {
+          "title": "Nature sociologique / Ara-piarahamonina",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Diderot",
+              "french": "L'homme est né pour la société.",
+              "malagasy": "Teraka ho an'ny fiarahamonina ny olona"
+            },
+            {
+              "id": "2",
+              "author": "Aristote",
+              "french": "La societe est la realite premiere de l'homme",
+              "malagasy": "Ny fiarahamonina no zava-misy voalohany eo @ olona"
+            },
+            {
+              "id": "3",
+              "author": "Durkheim",
+              "french": "L'homme n'est lui-même que dans et par la societe.",
+              "malagasy": "Tsy araka ny maha izy azy ny olona raha tsy ao sy @ alalan'ny fiarahamonina"
+            },
+            {
+              "id": "4",
+              "author": "Kant",
+              "french": "L'homme est un animale politique",
+              "malagasy": "Biby miara-miaina ny olona"
+            },
+            {
+              "id": "5",
+              "author": "Rousseau",
+              "french": "L'homme est naturellement bon, c'est la société qui le corrompt",
+              "malagasy": "Tsara ny olona tany ampiandohana, fa ny fiarahamanina no nanimba azy"
+            },
+            {
+              "id": "6",
+              "author": "Marx",
+              "french": "L'homme est un être vivant crée pour le travail, grâce à son travail, l'homme peut maitriser la nature ou la societe",
+              "malagasy": "Ny olona dia zava-mananaina noforonina mba hiasa, noho ny asany dia afaka hifehy ny voary sy ny fiarahamonina izy"
+            },
+            {
+              "id": "7",
+              "author": "Marx Et Engels",
+              "french": "Les hommes font leur histoire",
+              "malagasy": "Ny olombelona no mandrafitra ny tantarany"
+            }
+          ]
+        },
+        {
+          "title": "Nature philosophique / Ara-pilozofika",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Pascal",
+              "french": "L'homme est un roseau, le plus faible de la nature, mais un Roseau pensant",
+              "malagasy": "Ny alona dia zozoro, osa indrindro @zavaboary, fa zozozro misaina"
+            },
+            {
+              "id": "2",
+              "author": "Pascal",
+              "french": "La pense fait la grandeur de l'homme",
+              "malagasy": "Ny fisainana no maha ambony ny olona"
+            },
+            {
+              "id": "3",
+              "author": "Leiris",
+              "french": "L'homme est un être doué de culture",
+              "malagasy": "Zavaboary manana kolontsaina ny olana"
+            },
+            {
+              "id": "4",
+              "author": "Kant",
+              "french": "L'homme est un animal raisonnable",
+              "malagasy": "Biby misaina ny olona"
+            },
+            {
+              "id": "5",
+              "author": "Shopenhauer",
+              "french": "L'homme est un animal métaphysique",
+              "malagasy": "Biby metafizika ny olona"
+            },
+            {
+              "id": "6",
+              "author": "Descartes",
+              "french": "Je suis une chose vraie, vraiment existante, une chose qui pense",
+              "malagasy": "Tena zavamisy mariana aho, tena mitombona ny fisiako, zavamisy misaína aho"
+            },
+            {
+              "id": "7",
+              "author": "Heidegger",
+              "french": "L'homme est un être pour la mort",
+              "malagasy": "Miroana ny @fahafatesana ny maha alona"
+            },
+            {
+              "id": "8",
+              "author": "Pascal",
+              "french": "L'homme n'est ni ange, ni bête et le malheur veut que qui veut l'ange fait la bête",
+              "malagasy": "Sady tsy anjely ny olona no tsy biby"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PHILOSOPHIE GENERALE / FILOZOFIA @ ANKAPOBENY",
+      "subCategories": [
+        {
+          "title": "Définitions",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Spencer",
+              "french": "La philosophie, c'est le savoir totalement unifie",
+              "malagasy": "Ny filozofia dia fahalalana voaravanea tanteraka"
+            },
+            {
+              "id": "2",
+              "author": "Hegel",
+              "french": "La philosophie c'est la pense qui se critique elle-même",
+              "malagasy": "Ny saina izay mitsikera ny tenany ihany no atao hoe filozofia"
+            },
+            {
+              "id": "3",
+              "author": "Socrate",
+              "french": "connais-toi, toi meme",
+              "malagasy": "Fantaro ny tenano"
+            }
+          ]
+        },
+        {
+          "title": "Son essence / Ny maha izy azy ny filozofia",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Jasper",
+              "french": "L'essence de la philosophie c'est la recherché de la vérité",
+              "malagasy": "Fitadiavana ny marina ny maha izy azy ny filozofia"
+            },
+            {
+              "id": "2",
+              "author": "Caranti",
+              "french": "La philosophie ne se definie pas, elle se fait",
+              "malagasy": "Tsy faritana ny filozofia fa hatao"
+            },
+            {
+              "id": "3",
+              "author": "Kant",
+              "french": "Il n'y a pas de philosophie que l'on puisse apprendre, on n'apprend qu'à philosopher",
+              "malagasy": "Tsy misy filozofia azo ianarana, mianatra manao filozofia no azo atao"
+            },
+            {
+              "id": "4",
+              "author": "Jaspers",
+              "french": "Essence de la philosophie c'est la recherché de la verite et non de sa possession",
+              "malagasy": "Ny maha filozofia ny filozofia dia ny fikarohana ny marina fa tsy ny fananana azy"
+            }
+          ]
+        },
+        {
+          "title": "Sa valeur / Ny lanjany",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Bergson",
+              "french": "La philosophie est une interrogation sur le réel",
+              "malagasy": "Fametrahana fanontaniana @tontolo amkapabeny ny filozofia"
+            },
+            {
+              "id": "2",
+              "author": "Lagneau",
+              "french": "La philosophie est la recherché de la réalité par l'étude de l'esprit",
+              "malagasy": "Fikarohana ny zavamisy @ alalan'ny fandinihan'ny saina ny filozofia"
+            },
+            {
+              "id": "3",
+              "author": "Brunschvicg",
+              "french": "La philosophie est une théorie de la connaissance",
+              "malagasy": "Lamin-kevitra momba ny fahalalana ny filozofia"
+            }
+          ]
+        },
+        {
+          "title": "Sa nécessite / Ny tsy maintsy ilana azy",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Descartes",
+              "french": "Ne pas philosophé c'est vivre en aveugle",
+              "malagasy": "Miaina anjambanay ny tsy manao filozofia"
+            },
+            {
+              "id": "2",
+              "author": "Pascal",
+              "french": "Se moquer de la philosophie, c'est vraiment philosophe",
+              "malagasy": "Ny tsy miraharaha filozofia no tena manao filozofia"
+            },
+            {
+              "id": "3",
+              "author": "Jaspers",
+              "french": "Personne ne peut se passer de la philosophie",
+              "malagasy": "Tsy afa-miala @ filozofia ny olona"
+            },
+            {
+              "id": "4",
+              "author": "Spinoza",
+              "french": "La philosophie rend heureux car on en tire de la joie et de la gaieté en connaissant les choses",
+              "malagasy": "Mahasambatra ny filozofia, satria mitondra hafaliana sy haravoana @alalan'ny famataran-javatra"
+            },
+            {
+              "id": "5",
+              "author": "Epicure",
+              "french": "Le Bonheur de l'homme est le but supérieur de la philosophie",
+              "malagasy": "Ny fahasambarana no tanjona faratampon'ny filozofia"
+            },
+            {
+              "id": "6",
+              "author": "Descartes",
+              "french": "C'est proprement avoir les yeux fermes, sans tacher jamais de les ouvrir, que de vivre sans philosopher",
+              "malagasy": "Dia tena fanakipiana ny maso, ka minia tsy hanokatra izany ny miaina tsy manao filozofia"
+            },
+            {
+              "id": "7",
+              "author": "Gusdore",
+              "french": "La philosophie residue devrait etre eliminee de plus en plus par la connaissance scientifique. Si elle est encore, c'est parce que la science n'est pas encore arrivée a son terme",
+              "malagasy": "Ny filozofia dia efa tokony ariana ary azo ovana @fahalalana siantifika, raha mbola misy ny filozofia dia satria tsy mbola tonga hatramin'ny farany ny siansa"
+            }
+          ]
+        },
+        {
+          "title": "L'esprit philosophique - Esprit d'étonnement / Toe-tsaina ara-pilozofika - Toetsaina miaaaa",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Jaspers",
+              "french": "La philosophie éveille la conscience",
+              "malagasy": "Mamoafoha ny saina ny manao filozofia"
+            },
+            {
+              "id": "2",
+              "author": "Aristote",
+              "french": "C'est l'émerveillement qui poussa les homes a philosopher",
+              "malagasy": "Ny zava-mahaliana no nanosika ny olona hanao filozofia"
+            },
+            {
+              "id": "3",
+              "author": "Jaspers",
+              "french": "S'étonner c'est tender a la connaissance",
+              "malagasy": "Miroso mankany @fahalalana ny olona gaga"
+            }
+          ]
+        },
+        {
+          "title": "L'esprit philosophique - Esprit de doute / Toe-tsaina ara-pilozofika - Toetsaing misalasala",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Nietzsche",
+              "french": "Ce n'est pas le doute mais la certitude qui nous rend fou",
+              "malagasy": "Tsy ny ahiahy fa ny firokisan-tena no maha lasa adala"
+            },
+            {
+              "id": "2",
+              "author": "Jaspers",
+              "french": "Le doute engendre l'examen et la certitude",
+              "malagasy": "Miteraka fanadihadiana sy fahafantarana ny marina ny ahiahy"
+            },
+            {
+              "id": "3",
+              "author": "Montaigne",
+              "french": "Il vaut mieux se pencher vers le doute que vers l'assurance",
+              "malagasy": "Aleo miantehatra @ ahiahy toy izay @ fitokisantena"
+            },
+            {
+              "id": "4",
+              "author": "Peguy",
+              "french": "Une grand philosophie n'est pas celle qui installe une veritie definitive, masi celle qui introduit une inquietude",
+              "malagasy": "Ny tena filozofia lehibe dia tsy izay mametraka ny fahamarinana raijitra fa izay mampiditra fisalasalana"
+            },
+            {
+              "id": "5",
+              "author": "Descartes",
+              "french": "Ne jamais recevoir aucune chose pour vraie que je ne connaisse pas évidemment être telle",
+              "malagasy": "Tsy mandray zavtra iray tena ho marina aho afa tsy izay fa tena izy mazava tsara"
+            }
+          ]
+        },
+        {
+          "title": "L'esprit philosophique - Esprit critique / Toe-tsaina ara-pilozofika - Toe-tsaina mitsikera",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Alain",
+              "french": "Penser c'est dire non",
+              "malagasy": "Manao tsia ny mihevitra"
+            },
+            {
+              "id": "2",
+              "author": "Alain",
+              "french": "Reflechir c'est nier ce que l'on sait deja",
+              "malagasy": "Manda izay efa fantany ny mandinika"
+            },
+            {
+              "id": "3",
+              "author": "Ronstand",
+              "french": "La philosophie doit démontrer par les arguments, elle fait apparaitre a al pensée critique et non à la peur ou à la confiance",
+              "malagasy": "Manaporofo avy amin'ny rindrankevitra ny filozofia, mampiasa saina mitsikera izy fa tsy miankina amin 'ny tahotra sy ahiahy"
+            },
+            {
+              "id": "4",
+              "author": "Nietzsche",
+              "french": "Nous ne voyons pas que la vérité reste encore vérité quand on lui enlève ses voiles",
+              "malagasy": "Tsy mino izahay fa ijanona ho marina ny marina raha esorina ireo voaly manarona azy"
+            },
+            {
+              "id": "5",
+              "author": "Descartes",
+              "french": "Il faut obliger l'erreur à apparaitre comme telle",
+              "malagasy": "Tsy maintsy haseo @ tena endriny ny hevi-diso"
+            },
+            {
+              "id": "6",
+              "author": "Heidegger",
+              "french": "C'est une existence banale et inauthentique que celle qui ne se met jamais en question",
+              "malagasy": "Fiainana mandeha ho azy no tsy ara-dalana izay tsy mba misy fametraham-panantaniana"
+            },
+            {
+              "id": "7",
+              "author": "Jankelevicth",
+              "french": "Philosophe revient a ceci: se comporter a regard de l'univers comme si rien n'allait de soi",
+              "malagasy": "Ny manao filozofia dia midika ho: mitondra tena manoloana ny tontolo ka mihevitra fa tsy misy zavatra mandeha ho azy sy araka ny tokony ho izy"
+            },
+            {
+              "id": "8",
+              "author": "Jaspers",
+              "french": "Faire de la philosophie c'est être en route, en philosophie les questions sont plus important que les réponses et chaque réponse devient une nouvelle question",
+              "malagasy": "Ny manao filozofia dia mizotra an-dalana eo @ filozofia ny fanontaniana no zava-dehibe kokaa noho ny valin-teny ary ny valinteny tsirairay avy dia lasa fanontaniana vaovao"
+            }
+          ]
+        },
+        {
+          "title": "La vérité philosophique / Ny marina ara-plozofia",
+          "citations": [
+            {
+              "id": "1",
+              "author": "St Thomas",
+              "french": "La vérité est l'adéquation de l'intelligence et de la réalité",
+              "malagasy": "Ny marina dia fifanajoana eo @fisainana sy ny zava-misy"
+            },
+            {
+              "id": "2",
+              "author": "Antoine de St Exupéry",
+              "french": "La vérité n'est pas à moi ni à toi, elle est devant nous",
+              "malagasy": "Ny marina tsy ahy tsy anao fa ery anoloantsika"
+            },
+            {
+              "id": "3",
+              "author": "Platon",
+              "french": "Philosopher c'est apprendre a mourir",
+              "malagasy": "Mianatra ny ho faty ny manao filozofia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PHILOSOPHIE DES SCIENCES / NY FILOZOFIA MOMBA NY SIANSA",
+      "subCategories": [
+        {
+          "title": "Définitions et généralités",
+          "citations": [
+            {
+              "id": "1",
+              "author": "St Augustin",
+              "french": "La philosophie est la mere de toute les science",
+              "malagasy": "Ny filozofia no renin'ny hairaha rehetra"
+            },
+            {
+              "id": "2",
+              "author": "Larousse",
+              "french": "La science est une connaissance exacte, réelle et précise",
+              "malagasy": "Ny siansa dia fahalalana matipaika, mifanojo ary azo antoka"
+            },
+            {
+              "id": "3",
+              "author": "Goblot",
+              "french": "La science est la connaissance et l'explication objective et rationnelle des lois de l'univers",
+              "malagasy": "Fahalalana tsy mitanila ary ara-kevitra mikasika ny lalana mifehy ny tontolo ny siansa"
+            },
+            {
+              "id": "4",
+              "author": "Goblot",
+              "french": "Une science est un système de connaissance liées et se rapporte au même sujet",
+              "malagasy": "Ny siansa dia rindram-pahalalana mifandray tsara araka ny ny fanjohin-kevitra sy miompana @ zavatra iray"
+            },
+            {
+              "id": "5",
+              "author": "Aristote",
+              "french": "Il n'y a de science que ce qui est générale",
+              "malagasy": "Tsy misy siansa afa tsy izay miompana @ ankapobeny"
+            },
+            {
+              "id": "6",
+              "author": "Claude Bernard",
+              "french": "Il n'y a de science que ce qui est caché",
+              "malagasy": "Ny siansa dia zava- miafina ao ampiasy azy"
+            }
+          ]
+        },
+        {
+          "title": "La connaissance scientifique / Ny mariana ara-tsiantifika",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Brunschvicg",
+              "french": "Connaitre c'est mesurer",
+              "malagasy": "Ny atao hoe mahalala dia mandrefy"
+            },
+            {
+              "id": "2",
+              "author": "Bachelard",
+              "french": "En science rien n'est donne",
+              "malagasy": "@siansa tsy misy vonona avy hatrany vao arafitra daholo"
+            },
+            {
+              "id": "3",
+              "author": "Bachelard",
+              "french": "La connaissance scientifique n'est pas la connaissance sensible",
+              "malagasy": "Tsy fahalalana ara-tsapa ny fahalalana ara-tsiansa"
+            }
+          ]
+        },
+        {
+          "title": "Esprit scientifique / Ny toetsaiana siantifika",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Michaux",
+              "french": "toute science crée une nouvelle ignorance",
+              "malagasy": "Miteraka habadoana vaovao ny siansa rehetra"
+            },
+            {
+              "id": "2",
+              "author": "Descartes",
+              "french": "Le douteur est le vrai savant",
+              "malagasy": "Izay Mpametraka ahiahy no tena siantifika"
+            },
+            {
+              "id": "3",
+              "author": "Bachelard",
+              "french": "L'esprit scientifique est esentiellement une rectification du savoir",
+              "malagasy": "Ny toetsaina siantifika dia fanitsiana fahalalana"
+            },
+            {
+              "id": "4",
+              "author": "Boutroux",
+              "french": "l'esprit scientifique est ... source, règle, mesure et contrôle de toute connaissance",
+              "malagasy": "Ny toetsaina siantifika dia... loharano, fitsipika, fandrefesana sy fanaraha-maso ny fahalalana rehetra"
+            },
+            {
+              "id": "5",
+              "author": "Boutroux",
+              "french": "L'esprit scientifique n'est pas quelque chose de toute fait et de donnée, mais forme à mesure que la source se crée et progresse",
+              "malagasy": "Ny toetsaina siantifika dia tsy zavatra efa mipetraka na voavolavola mialoha, fa miforona @ alalan'ny fiforonana sy fivoaran'ny siansa"
+            },
+            {
+              "id": "6",
+              "author": "Louis Pasteur",
+              "french": "Le hasard ne favorise que les esprits préparés",
+              "malagasy": "Ny kisendrasendra, dia tsy manomana afa-tsy ny saina efa voahamana"
+            },
+            {
+              "id": "7",
+              "author": "Poincare",
+              "french": "Le hasard est la mesure de votre ignorance",
+              "malagasy": "Ny kisendrasendra no andrefesana ny tsy fahalalana"
+            },
+            {
+              "id": "8",
+              "author": "Freire",
+              "french": "Ce qu'il veut le scientifique, c'est la vérité de la réalité, et non la soumission de celle-ci a la réalité a lui",
+              "malagasy": "Ny zavatra irin'ireo siantifika dia ny fahamarinan'ny zava-misy, fa tsy ny fileferan'ny zava-misy eo @fahamarainana ananany"
+            },
+            {
+              "id": "9",
+              "author": "Spinoza",
+              "french": "Le hasard n'est pas l'absence de la nécessité, mais l'ignorance de la nécessité",
+              "malagasy": ""
+            }
+          ]
+        },
+        {
+          "title": "L'expérimentation / Ny fanandramana",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Claude Bernard",
+              "french": "Le fait suggère l'idée, l'idée dirige l'expérience, l'expérience juge l'idée",
+              "malagasy": "Ny trangan-javatro mitondra hevitra, ny hevitra mitarika ny fananmdramana, ny fanandramana mitsara hevitra"
+            },
+            {
+              "id": "2",
+              "author": "Renan",
+              "french": "Ce qui n'est pas expérimentale n'est pas scientifique",
+              "malagasy": "Izay tsy azo anaovana fanandramana dia tsy siantifika"
+            },
+            {
+              "id": "3",
+              "author": "Bachelard",
+              "french": "Experience s tune raison confirme",
+              "malagasy": "Ny fanandramana dia fisainana nohamarinina"
+            },
+            {
+              "id": "4",
+              "author": "Alain",
+              "french": "Il faut bien être savant pour savoir un fait",
+              "malagasy": "Tsy maintsy efa manampahaizana ara-tsiansa vao afaka mahlala zavatra iray"
+            },
+            {
+              "id": "5",
+              "author": "Bachelard",
+              "french": "L'observation scientifique est toujours une observation polémique",
+              "malagasy": "Ny fandinihana ara-tsiansa dia fandinihana miteraka ady hevitra mandrakariva"
+            },
+            {
+              "id": "6",
+              "author": "Kant",
+              "french": "Le savant ne cherche pas l'essence de la chose",
+              "malagasy": "Ny mpikaroka siantifika dia tsy mikatsaka ny maha izy azy ny zavatra iray"
+            },
+            {
+              "id": "7",
+              "author": "Bernard",
+              "french": "Les faits ne parlent qu'à l'esprit préparé",
+              "malagasy": "Ny zava-dinihin'ny saina dia tsy miteny afa-tsy @ siansa efa voahomana"
+            },
+            {
+              "id": "8",
+              "author": "Bernard",
+              "french": "L'hypothèse est acte de l'esprit pour donner une solution au fait-problème",
+              "malagasy": "Ny petrakevitra dia asan'ny saina manome vahaolana @ zava-dinihina izay mametraka olana"
+            },
+            {
+              "id": "9",
+              "author": "Lalande",
+              "french": "Vérifier c'est vérifier par une confrontation avec le fait si une donnée est vraie ou fausse",
+              "malagasy": "Ny manamarina dia manamarina @alalan'ny fampifanatrehana ny petrak'evitra @zavamisy dinihina, mba hahita na marina na tsia"
+            }
+          ]
+        },
+        {
+          "title": "Le déterminisme / Fifandraisan'ny banton-javtra sy ny vokany",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Bacon",
+              "french": "Connaître vraiment c'est connaitre la cause",
+              "malagasy": "Ny tena mahalala dia mahalala ny antony"
+            },
+            {
+              "id": "2",
+              "author": "Lavoisier",
+              "french": "Rien ne se perd, rien ne se crée, tout se transforme",
+              "malagasy": "Tsy misy zavtra very, tsy misy zavtra miforona miavaova ny rehetra"
+            },
+            {
+              "id": "3",
+              "author": "David Hume",
+              "french": "Il n'y a pas de connaissance sans l'empirisme",
+              "malagasy": "Tsy misy ahlalana ivelan'ny fahatsapana"
+            }
+          ]
+        },
+        {
+          "title": "Valeur de la science / Ny lanjan'ny siansa",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Goblot",
+              "french": "Une connaissance sans science est une ignorance",
+              "malagasy": "Tsy fahalalana ny fahalalana tsy misy siansa"
+            },
+            {
+              "id": "2",
+              "author": "Descartes",
+              "french": "Par la science, l'homme deviant maître et possesseur de la nature",
+              "malagasy": "Noho ny siansa dia lasa tompo sy mpifehy ny zavaboahary ny olona"
+            },
+            {
+              "id": "3",
+              "author": "Boutroux",
+              "french": "La science n'est pas seulement une connaissance, c'est une education",
+              "malagasy": "Ny siansa dia tsy fahlalana fotsiny fa fanabeazana ihany koa"
+            },
+            {
+              "id": "4",
+              "author": "Renan",
+              "french": "Lo science seule peut fournir à l'homme la chase nécessaire à la vie",
+              "malagasy": "Ny siansa ihany no afaka hiantoka ny zavatra ilain'ny olona eo @fiainany"
+            },
+            {
+              "id": "5",
+              "author": "Bacon",
+              "french": "Savoir pour prévoir, prévoir pour pouvoir",
+              "malagasy": "Mahalala mba ahafahana miomana, miomana mba ahazoana mifehy"
+            },
+            {
+              "id": "6",
+              "author": "Jacobi",
+              "french": "Le but unique de la science est l'honneur de l'esprit humain",
+              "malagasy": "Ny tanjona manokan'ny siansa dia hajan'ny sain'olombelona"
+            }
+          ]
+        },
+        {
+          "title": "Limite de la science / fetran'ny siansa",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Husserl",
+              "french": "Dans la détresse de notre vie, la science n'a rien à nous dire",
+              "malagasy": "@fahoriana manjo antsika, tsy manankambara @tsika ny siansa"
+            },
+            {
+              "id": "2",
+              "author": "Rabelais",
+              "french": "La science sans conscience n'est que ruine de l'âme",
+              "malagasy": "Ny siansa tsy misy feon'ny fieritreretana dia faharavan'ny fanahy"
+            },
+            {
+              "id": "3",
+              "author": "Le Dantec",
+              "french": "Il n'y a de science que du measurable",
+              "malagasy": "Tsy misy afa tsy izay azo refesina ao @ siansa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "LA PHILOSOPHIE MORALE / FILOZOFIA MORALY",
+      "subCategories": [
+        {
+          "title": "Généralités",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Pascal",
+              "french": "La vraie morale se moque de la morale",
+              "malagasy": "Ny tena valahara dia tsy voafehim-balahara"
+            },
+            {
+              "id": "2",
+              "author": "Durkheim",
+              "french": "Là où commence une vie en groupe, commence la morale",
+              "malagasy": "Miara-manomboka @ fiarahamonina ny moraly"
+            }
+          ]
+        },
+        {
+          "title": "Définition de la morale / Famaritana ny moraly",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Schifres",
+              "french": "La morale est une théorie raisonnée sur le bien et le mal",
+              "malagasy": "Lamin-kevitra voasaina mamba ny tsra sy ny ratsy ny moraly"
+            },
+            {
+              "id": "2",
+              "author": "Alain",
+              "french": "La morale repose tout entière sur la dignité de la personne",
+              "malagasy": "Miorina tanteraka @ hasina maha olona ny marely"
+            },
+            {
+              "id": "3",
+              "author": "Spinoza",
+              "french": "La morale est une chose intérieure, c'est une affaire de connaissance et de raison",
+              "malagasy": "Zavatra avy amin'ny olona ihany, miankina @fahalalana sy ny saina moraly"
+            },
+            {
+              "id": "4",
+              "author": "Lalande",
+              "french": "La morale se définit : l'ensemble des règles suivant lesquelles on doit agir et juger des actions au point de vue du bien et du mal",
+              "malagasy": "Ny moraly dia fitambaran'ireo fitsipika izay tokony arahina rehetja hanao zavatra na hitsara izay atao mikasika ny tsara sy ny ratsy"
+            },
+            {
+              "id": "5",
+              "author": null,
+              "french": "La morale est la science de ce qui doit être la conduite humaine",
+              "malagasy": "Ny moraly dia siansa momba ny tokony ho fitondratenan'ny olona"
+            },
+            {
+              "id": "6",
+              "author": "Alain",
+              "french": "Il n'y a d'autres dans la morale que le sentiment de la dignité",
+              "malagasy": ""
+            }
+          ]
+        },
+        {
+          "title": "La liberté morale / Ny fahafahana",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Sartre",
+              "french": "La condition première de l'action, c'est la liberté",
+              "malagasy": "Ny fepetra voalohany hahazoana mihetsika dia ny fahafahan"
+            },
+            {
+              "id": "2",
+              "author": "Sartre",
+              "french": "L'homme est condamne à être libre",
+              "malagasy": "Voaheloka ho afaka ny olona"
+            },
+            {
+              "id": "3",
+              "author": "Sartre",
+              "french": "La liberté marque la nature humaine",
+              "malagasy": "Manooritra ny maha izy azy ny olana ny fahafahana"
+            }
+          ]
+        },
+        {
+          "title": "La conscience morale / Ny tsiarontsaina",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Swedenborg",
+              "french": "La conscience marque la présence de DIEU en nous",
+              "malagasy": "Manamarika ny fisian'Andriamanitra ao amin'ny olona ny tsiarontsaian"
+            },
+            {
+              "id": "2",
+              "author": "Rousseau",
+              "french": "La conscience morale est une instinct divin, un juge infaillible du bien et du mal",
+              "malagasy": "Ny tsiarontsaina dia fironana ovy @ Andriamanitra mpitsara tsy mety diso ny tsara sy ratsy"
+            },
+            {
+              "id": "3",
+              "author": "Didier Julia",
+              "french": "La conscience morale est le sentiment immediate du bien et du mal",
+              "malagasy": "Fihetseham-po eo no eo momba ny soa sy ny ratsy ny tsiarontsaina"
+            },
+            {
+              "id": "4",
+              "author": "Kant",
+              "french": "La conscience est la raison pratique qui montre à l'homme son devoir",
+              "malagasy": "Ny tsiarontsaina dia ilay saina mampiseho @ olona ny adidiny."
+            },
+            {
+              "id": "5",
+              "author": "Hegel",
+              "french": "La conscience absolument parlant est la relation du juge à l'objet, soit intérieur, soit extérieur",
+              "malagasy": "Ny ahiahy rehetra tena marina dia ny fifandraisan'ny izaha sy ny zava-misy na io anatiny na io ivelany"
+            },
+            {
+              "id": "6",
+              "author": "Pascal",
+              "french": "La conscience est le meilleur livre de la morale que nous ayons celui qu'on doit consulter le plus",
+              "malagasy": "Ny tsiarontsaina no boky tsara indrindra mikasika ny moraly izay ananantsika ka tokony ho dinihina mihoatra noho ny hafa"
+            },
+            {
+              "id": "7",
+              "author": "Durkheim",
+              "french": "Il n'y a pas de crime, même de mal en soi",
+              "malagasy": "Tsy ízany hoe habibiana na ratsy efa mipetraka mialoha izany"
+            }
+          ]
+        },
+        {
+          "title": "Droit et devoir / Ny zo sy adidy",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Nietzsche",
+              "french": "Sans contrat pas de droit",
+              "malagasy": "Raha tsy misy fifanarahana tsy ny zo"
+            },
+            {
+              "id": "2",
+              "author": "Kant",
+              "french": "Tu dois donc tu peux",
+              "malagasy": "Tsy maintsy manatanteraka noho izany afaka ny hanatanteraka"
+            },
+            {
+              "id": "3",
+              "author": "Kant",
+              "french": "Le droit est le pouvoir faire son devoir",
+              "malagasy": "Ny zo dia ny fahazaana manao ny adidin'ny tena"
+            },
+            {
+              "id": "4",
+              "author": "Kant",
+              "french": "Le devoir est la necessite d'accomplir une action par respect pour la loi",
+              "malagasy": "Filana hanatontosa asa ho fanajana ny lalana ara-pitondrana-tena ny adidy"
+            },
+            {
+              "id": "5",
+              "author": "Antoine de St Exupéry",
+              "french": "Etre home c'est etre responsable",
+              "malagasy": "Ny maha olona dia ny fandraisana andraikitra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "LA PHILOSOPHIE POLITIQUE / FILOZOFIA POLITIKA",
+      "subCategories": [
+        {
+          "title": "DEFINITION / Famaritana",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Littre",
+              "french": "La politique c'est la science du gouvernement",
+              "malagasy": "Ny politika dia haiary entina mitantana ny fanjakana"
+            },
+            {
+              "id": "2",
+              "author": "Marx",
+              "french": "La politique est art de mentir",
+              "malagasy": "Ny politika dia fahaiza-mandainga"
+            },
+            {
+              "id": "3",
+              "author": "Foulan",
+              "french": "La politique est une course au pouvoir",
+              "malagasy": "Ny politika dia azakazaka ho eo @ fitondrana ny fanjakana"
+            }
+          ]
+        },
+        {
+          "title": "L'etat de nature et l'etat social / Ny toetra ara-boajanahary sy ara-piarahamanina",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Rousseau",
+              "french": "L'homme est ne bon mais c'est la societe qui le deprave",
+              "malagasy": "Teraka tsara ny alona fa ny fiarahamonina no nanimba azy"
+            },
+            {
+              "id": "2",
+              "author": "Spinoza",
+              "french": "L'etat libere l'individu de l'etat de nature",
+              "malagasy": "Manafaka ny tsirairay amin'ny toetra voajanahary ny fanjakana"
+            },
+            {
+              "id": "3",
+              "author": "Thomas Hobbes",
+              "french": "L'homme est un loup pour l'homme",
+              "malagasy": "Ny olana dia ambahodia ho an'ny alona"
+            }
+          ]
+        },
+        {
+          "title": "L'etat et le pouvoir de l'etat / Ny fanjakana sy ny fahefam-panjakana",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Eric Weil",
+              "french": "L'etat est une organisation d'une communaute historique",
+              "malagasy": "Ny fanjakana dia fandaminana ankahonam-piarahamonina ara-tantara iray"
+            },
+            {
+              "id": "2",
+              "author": "Lenine",
+              "french": "L'etat est une machine qui permet aux uns d'opprimer les autres",
+              "malagasy": "Milina ahafahan'ny sasany mamoritra ny hafa ny fanjakana"
+            },
+            {
+              "id": "3",
+              "author": "Lenine",
+              "french": "Tant que l'état existe, il n'y a pas de liberte",
+              "malagasy": "Raha mbola misy fanjakana dia tsy misy ny fahafahana"
+            }
+          ]
+        },
+        {
+          "title": "Liberté politique / Ny fahafahana ara-politika",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Montesquieu",
+              "french": "La liberté politique est le droit de faire tout ce que les lois permettent",
+              "malagasy": "Zo ahafahana manao izay araka ny lalana ny fahafahana ara-politika"
+            },
+            {
+              "id": "2",
+              "author": "Spinoza",
+              "french": "Le fondement de l'état ne réside pas dans la contrainte mais dans la liberte",
+              "malagasy": "Tsy ao @ fanerena, fa ao @fahafahana no fepetra iarenan'ny fanjakana"
+            },
+            {
+              "id": "3",
+              "author": "Lacordaire",
+              "french": "Entre le faible et le fort, c'est la liberté qui opprime et c'est la loi qui libere",
+              "malagasy": "Anelanelan'ny osa sy ny matanjaka, ny fahafahana no mangeja ary ny lalana no manafaka"
+            }
+          ]
+        },
+        {
+          "title": "Les doctrines politique / Ireo firehan-kevitra ara-politique",
+          "citations": [
+            {
+              "id": "1",
+              "author": "Jean Grave",
+              "french": "Ni dieu, ni maitre",
+              "malagasy": "Tsy manana Andriamanitra, ary tsy manan-tompo"
+            },
+            {
+              "id": "2",
+              "author": "Adam Smith",
+              "french": "Laisser-faire, laisser passer",
+              "malagasy": "Avelao hanao, ary avelao andeha"
+            },
+            {
+              "id": "3",
+              "author": "Paule Valery",
+              "french": "Si l'etat est fort il nous écrase, s'il est faible, nous perissons",
+              "malagasy": "Raha matanjaka ny fanjakana dia mamoritra antsika, raha osa kosa izy, dia simba isika"
+            },
+            {
+              "id": "4",
+              "author": "Lincoln",
+              "french": "La democratie est le gouvernement du peuple, par le peuple et pour le peuple",
+              "malagasy": "Ny demokrasia dia fanjakana an'ny vahoaka avy amin'ny vahoaka ary ho an;ny vahoka"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

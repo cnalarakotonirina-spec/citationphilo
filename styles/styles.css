@@ -1,0 +1,82 @@
+.pageContent {
+  max-width: 600px;
+  margin: 20px auto;
+  margin-bottom: 0px;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background-color: aqua;
+}
+#citation {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+#auteur {
+  font-size: 1.2em;
+  color: #555;
+}
+#prev {
+  padding: 10px 20px;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+#next {
+  padding: 10px 20px;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+.list {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+.list:hover {
+  margin: 20px;
+  margin-top: 5px;
+  text-align: left;
+  padding: 10px;
+  border: 1px solid #007bff;
+}
+body {
+  background-color: #f4f4f4;
+  margin: 0;
+}
+.footer {
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: #007bff;
+  color: white;
+  width: 100%;
+  bottom: 0;
+}
+.container {
+  margin: 0 auto;
+  padding: 20px;
+  padding-bottom: 0px;
+  display: flex;
+}
+/* mobile */
+@media (max-width: 589px) {
+  .container {
+  margin: 0 auto;
+  padding: 20px;
+  padding-bottom: 0px;
+  display: block;
+}
+}
